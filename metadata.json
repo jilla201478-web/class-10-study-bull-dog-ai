@@ -1,0 +1,6 @@
+{
+  "name": "Bulldog AI",
+  "description": "CBSE Class 10 AI study companion with official CBSE PYQ & SQP papers, doubt solver chat, live voice tutor in 22+ Indian languages, MCQ quizzes, chapter notes, flashcards, and board answer evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

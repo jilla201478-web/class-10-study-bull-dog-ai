@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Bulldog AI</string>
+    <string name="cd_bulldog_mascot">Bulldog AI study mascot</string>
+    <string name="cd_study_hero">Scholarly study desk with open notebook and brass lamp</string>
+    <string name="cd_empty_notebook">Illustration of tied hardcover notebooks</string>
+    <string name="cd_toggle_theme">Switch light or dark notebook theme</string>
+    <string name="cd_attach_photo">Attach photo from gallery</string>
+    <string name="cd_remove_photo">Remove attached photo</string>
+    <string name="cd_send_question">Send question</string>
+    <string name="cd_new_chat">Start new chat thread</string>
+    <string name="cd_chat_history">Open chat history</string>
+    <string name="cd_save_note">Save response to notebook</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_search_notebook">Search notebook</string>
+    <string name="cd_clear_search">Clear search</string>
+</resources>
